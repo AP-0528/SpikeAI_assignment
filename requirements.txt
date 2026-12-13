@@ -1,0 +1,8 @@
+# Python 3.11+. Pinned to the versions the project was built and tested with.
+fastapi==0.166.0
+uvicorn==0.56.0
+openai==3.66.0
+python-dotenv==1.2.4
+tzdata==2026.6
+httpx==0.29.0
+pytest==9.2.0

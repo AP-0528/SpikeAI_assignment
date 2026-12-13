@@ -1,0 +1,31 @@
+# Secrets: never commit
+.env
+*virtual key*.txt
+*.key
+
+# Runtime data
+/data/
+/reports/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+
+# Local tooling and the original brief (not needed to run the project)
+.claude/
+interview-task-1.pdf
+
+# Kept on this machine, left out of the submitted repo
+PLAN.md
+RECORDING.md
+runs/EXAMINER_PROMPT.md
+runs/sessions/
+runs/daily_checks/
+runs/transcripts/earlier/
+runs/transcripts/04_false_premise_initech.md
+runs/transcripts/06_redirect_globex.md
+runs/report_drafts/*/*
+scripts/export_runs.py
+tests/am_daily_checks.py
+!runs/report_drafts/acme/*web-lln1qc*
