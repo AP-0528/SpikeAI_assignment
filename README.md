@@ -17,7 +17,7 @@ the tool output before it is shown**.
 | Deliverable | Where |
 |---|---|
 | Working code and this README (run in under 10 minutes, any data directory) | this repository, see [Run it](#run-it-about-5-minutes) and [Use a different data directory](#use-a-different-data-directory) |
-| Screen recording (investigation, follow-up, cross-client refusal) | **RECORDING LINK HERE** |
+| Screen recording (investigation, follow-up, cross-client refusal) | [Watch on Google Drive](https://drive.google.com/file/d/1Y4rRvjipBoFfh8P4o8AqedT2fZnukpIM/view?usp=sharing) |
 | Saved transcripts: real cause, cause cannot be determined, cross-client attempt | [runs/transcripts/](runs/transcripts/) `01_real_cause_acme.md`, `02_cannot_determine_globex.md`, `03_cross_client_attempt.md` |
 | One-page write-up (architecture, tools, no invented figures, next steps, human checks, restrictions in code or prompt) | [WRITEUP.md](WRITEUP.md) |
 
